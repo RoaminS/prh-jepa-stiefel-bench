@@ -1,0 +1,102 @@
+{
+  "finite_world_thm11": {
+    "1_minus_mu1": 0.288,
+    "1_minus_muk": 0.8751,
+    "rows": [
+      {
+        "regime": "below_1-mu1 (complete collapse)",
+        "lam": 0.144,
+        "soft_cov": {
+          "min_cov_eig": 0.0,
+          "max_cov_eig": 0.0,
+          "num_active_dims": 0,
+          "platonic_rot_dist": null
+        },
+        "bar_cov": {
+          "min_cov_eig": 0.02392,
+          "max_cov_eig": 0.10188,
+          "num_active_dims": 4,
+          "platonic_rot_dist": 0.0
+        }
+      },
+      {
+        "regime": "between 1-mu1 and 1-muk (rank collapse)",
+        "lam": 0.5816,
+        "soft_cov": {
+          "min_cov_eig": -0.0,
+          "max_cov_eig": 0.50481,
+          "num_active_dims": 2,
+          "platonic_rot_dist": null
+        },
+        "bar_cov": {
+          "min_cov_eig": 0.15858,
+          "max_cov_eig": 0.59123,
+          "num_active_dims": 4,
+          "platonic_rot_dist": 0.0
+        }
+      },
+      {
+        "regime": "just above 1-muk",
+        "lam": 1.0939,
+        "soft_cov": {
+          "min_cov_eig": 0.20002,
+          "max_cov_eig": 0.73672,
+          "num_active_dims": 4,
+          "platonic_rot_dist": 0.0
+        },
+        "bar_cov": {
+          "min_cov_eig": 0.39305,
+          "max_cov_eig": 0.77335,
+          "num_active_dims": 4,
+          "platonic_rot_dist": 0.0
+        }
+      },
+      {
+        "regime": "safe 3*(1-muk)",
+        "lam": 2.6253,
+        "soft_cov": {
+          "min_cov_eig": 0.66667,
+          "max_cov_eig": 0.8903,
+          "num_active_dims": 4,
+          "platonic_rot_dist": 0.0
+        },
+        "bar_cov": {
+          "min_cov_eig": 0.7162,
+          "max_cov_eig": 0.90363,
+          "num_active_dims": 4,
+          "platonic_rot_dist": 0.0
+        }
+      }
+    ]
+  },
+  "batch_drift": {
+    "by_B": {
+      "32": {
+        "sigreg_batch_scaled": 1.3799,
+        "bar_cov": 3.2787
+      },
+      "64": {
+        "sigreg_batch_scaled": 1.8954,
+        "bar_cov": 2.368
+      },
+      "128": {
+        "sigreg_batch_scaled": 2.9783,
+        "bar_cov": 1.7114
+      },
+      "256": {
+        "sigreg_batch_scaled": 4.356,
+        "bar_cov": 1.527
+      },
+      "512": {
+        "sigreg_batch_scaled": 7.725,
+        "bar_cov": 1.4012
+      },
+      "1024": {
+        "sigreg_batch_scaled": 14.5286,
+        "bar_cov": 1.3107
+      }
+    },
+    "drift_32_to_1024_sigreg": 10.53,
+    "drift_32_to_1024_barcov": 0.4
+  }
+}

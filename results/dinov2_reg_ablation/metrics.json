@@ -1,0 +1,193 @@
+{
+  "vision_model": "facebook/dinov2-with-registers-base",
+  "text_model": "ibm-granite/granite-embedding-97m-multilingual-r2",
+  "num_register_tokens": 4,
+  "flickr30k_patch_outlier_ratio": 1.111,
+  "fit_wall_seconds": 28.46,
+  "raw_procrustes_cls_test": {
+    "R@1": 0.4490000009536743,
+    "R@5": 0.7770000100135803,
+    "R@10": 0.8809999823570251,
+    "mean_diag_cos": 0.21789869666099548
+  },
+  "adaptive_stiefel_cls_test": {
+    "R@1": 0.5199999809265137,
+    "R@5": 0.8420000076293945,
+    "R@10": 0.9079999923706055,
+    "mean_diag_cos": 0.17290756106376648
+  },
+  "adaptive_stiefel_cls_rho_a": 0.15,
+  "adaptive_stiefel_patch_test": {
+    "R@1": 0.578000009059906,
+    "R@5": 0.8600000143051147,
+    "R@10": 0.9269999861717224,
+    "mean_diag_cos": 0.18156081438064575
+  },
+  "adaptive_stiefel_patch_rho_a": 0.05,
+  "cls_sweep": [
+    {
+      "rho_a": 0.05,
+      "R@1": 0.5360000133514404,
+      "R@5": 0.847000002861023,
+      "R@10": 0.9179999828338623,
+      "mean_diag_cos": 0.16864967346191406
+    },
+    {
+      "rho_a": 0.15,
+      "R@1": 0.5379999876022339,
+      "R@5": 0.8410000205039978,
+      "R@10": 0.9179999828338623,
+      "mean_diag_cos": 0.17636092007160187
+    },
+    {
+      "rho_a": 0.25,
+      "R@1": 0.5360000133514404,
+      "R@5": 0.8379999995231628,
+      "R@10": 0.9190000295639038,
+      "mean_diag_cos": 0.18191157281398773
+    },
+    {
+      "rho_a": 0.4,
+      "R@1": 0.5199999809265137,
+      "R@5": 0.8360000252723694,
+      "R@10": 0.9139999747276306,
+      "mean_diag_cos": 0.18880268931388855
+    },
+    {
+      "rho_a": 0.6,
+      "R@1": 0.515999972820282,
+      "R@5": 0.8379999995231628,
+      "R@10": 0.9150000214576721,
+      "mean_diag_cos": 0.19739510118961334
+    },
+    {
+      "rho_a": 0.8,
+      "R@1": 0.5070000290870667,
+      "R@5": 0.8289999961853027,
+      "R@10": 0.9070000052452087,
+      "mean_diag_cos": 0.20745252072811127
+    },
+    {
+      "rho_a": 1.0,
+      "R@1": 0.45899999141693115,
+      "R@5": 0.8080000281333923,
+      "R@10": 0.8939999938011169,
+      "mean_diag_cos": 0.22571861743927002
+    }
+  ],
+  "patch_sweep": [
+    {
+      "rho_a": 0.05,
+      "R@1": 0.5879999995231628,
+      "R@5": 0.8650000095367432,
+      "R@10": 0.9269999861717224,
+      "mean_diag_cos": 0.18438930809497833
+    },
+    {
+      "rho_a": 0.15,
+      "R@1": 0.5669999718666077,
+      "R@5": 0.8529999852180481,
+      "R@10": 0.9229999780654907,
+      "mean_diag_cos": 0.20281703770160675
+    },
+    {
+      "rho_a": 0.25,
+      "R@1": 0.5519999861717224,
+      "R@5": 0.847000002861023,
+      "R@10": 0.9200000166893005,
+      "mean_diag_cos": 0.21516406536102295
+    },
+    {
+      "rho_a": 0.4,
+      "R@1": 0.5360000133514404,
+      "R@5": 0.8389999866485596,
+      "R@10": 0.9120000004768372,
+      "mean_diag_cos": 0.2295808494091034
+    },
+    {
+      "rho_a": 0.6,
+      "R@1": 0.5019999742507935,
+      "R@5": 0.8270000219345093,
+      "R@10": 0.9039999842643738,
+      "mean_diag_cos": 0.24532416462898254
+    },
+    {
+      "rho_a": 0.8,
+      "R@1": 0.4830000102519989,
+      "R@5": 0.8080000281333923,
+      "R@10": 0.8970000147819519,
+      "mean_diag_cos": 0.2595955729484558
+    },
+    {
+      "rho_a": 1.0,
+      "R@1": 0.44699999690055847,
+      "R@5": 0.7760000228881836,
+      "R@10": 0.871999979019165,
+      "mean_diag_cos": 0.2750345766544342
+    }
+  ],
+  "sku110k_unseen_shelf_benchmark": {
+    "CLS_FR_sparse_vs_packed_AUROC": 0.465,
+    "CLS_EN_sparse_vs_packed_AUROC": 0.4745,
+    "ZERO_YOLO_PATCH_FR_sparse_vs_packed_AUROC": 0.5002,
+    "ZERO_YOLO_PATCH_EN_sparse_vs_packed_AUROC": 0.4912
+  },
+  "yoloe_retail_14cls": {
+    "baked": true,
+    "weights": "yoloe11s_retail_14cls_baked.pt",
+    "size_mb": 27.84,
+    "classes": [
+      "person",
+      "store employee",
+      "shopping cart",
+      "supermarket shelf",
+      "empty shelf space",
+      "price tag",
+      "grocery product",
+      "beverage bottle",
+      "cardboard box",
+      "wooden pallet",
+      "fresh fruit",
+      "fresh vegetable",
+      "checkout counter",
+      "plastic crate"
+    ],
+    "sample_shelf_eval": [
+      {
+        "image": "test_2417.jpg",
+        "ms": 635.4,
+        "n_det": 1,
+        "counts": {
+          "person": 1
+        }
+      },
+      {
+        "image": "test_1394.jpg",
+        "ms": 39.6,
+        "n_det": 1,
+        "counts": {
+          "supermarket shelf": 1
+        }
+      },
+      {
+        "image": "test_1816.jpg",
+        "ms": 39.1,
+        "n_det": 1,
+        "counts": {
+          "supermarket shelf": 1
+        }
+      },
+      {
+        "image": "test_907.jpg",
+        "ms": 39.5,
+        "n_det": 11,
+        "counts": {
+          "price tag": 2,
+          "beverage bottle": 8,
+          "supermarket shelf": 1
+        }
+      }
+    ]
+  },
+  "total_runtime_min": 41.07
+}

@@ -1,0 +1,49 @@
+{
+  "title": "PRH-JEPA-Stiefel-Bench: Theory-Derived PyTorch Toolkit and Reproducible Empirical Companion to PRH-JEPA-Extended",
+  "upload_type": "software",
+  "description": "Reproducible PyTorch/NumPy toolkit (BarCovLoss, OASStiefelAdapter, AdaptiveRidgeStiefelAdapter, StiefelResidualAdapter, AnisotropicModalNoise, spectral_consensus_restarts, BoundedScalingLaw6P), sanitized Kaggle/CPU benchmark scripts, verified compact JSON/CSV result artifacts, standalone verification script, and publication figure generator accompanying the PRH-JEPA-Extended preprint (10.5281/zenodo.25486988, hal-05918669v1) and Lean 4.36.0 formalization (PALOMAR-2026-12-19-000238 v1, 10.5281/zenodo.25452949).",
+  "creators": [
+    {
+      "name": "Kocupyr, Romain",
+      "orcid": "0009-0004-3798-8232"
+    }
+  ],
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "version": "v1.0.0",
+  "keywords": [
+    "JEPA",
+    "Platonic Representation Hypothesis",
+    "Stiefel manifold",
+    "multimodal alignment",
+    "DINOv3",
+    "Qwen3",
+    "reproducible benchmarks"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.25486988",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.25452949",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000238&version=1",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "scheme": "arxiv",
+      "identifier": "arXiv:2610.39302",
+      "relation": "cites",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}

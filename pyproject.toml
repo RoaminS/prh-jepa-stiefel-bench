@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prh-jepa-stiefel"
+version = "1.0.0"
+description = "Certified-theory algorithmic toolkit and reproducible empirical benchmarks for PRH-JEPA-Extended: BarCovLoss, AdaptiveRidgeStiefelAdapter, StiefelResidualAdapter, AnisotropicModalNoise, and BoundedScalingLaw6P."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Romain Kocupyr" }
+]
+keywords = [
+  "JEPA",
+  "Platonic Representation Hypothesis",
+  "Stiefel manifold",
+  "Procrustes alignment",
+  "multimodal retrieval",
+  "DINOv3",
+  "Qwen3",
+  "formal verification",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.11",
+  "torch>=2.1",
+]
+
+[project.optional-dependencies]
+figures = [
+  "matplotlib>=3.7",
+  "pandas>=2.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/RoaminS/prh-jepa-stiefel-bench"
+Preprint = "https://doi.org/10.5281/zenodo.25486988"
+"Formal Proofs (Lean 4)" = "https://github.com/RoaminS/prh-jepa-extended-lean4"
+"Palomar Registry" = "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000238&version=1"
+
+[tool.setuptools.packages.find]
+include = ["prh_jepa_stiefel*"]

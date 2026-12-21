@@ -1,0 +1,135 @@
+{
+  "bench_2a": {
+    "100": {
+      "raw_procrustes": {
+        "R@1": 0.001,
+        "R@5": 0.011,
+        "cos": 0.0751
+      },
+      "prh_whitened_pairs_only": {
+        "R@1": 0.059,
+        "R@5": 0.163,
+        "cos": 0.1456
+      },
+      "oas_stiefel_unpaired_cov_whitened": {
+        "R@1": 0.054,
+        "R@5": 0.141,
+        "cos": 0.1355
+      },
+      "oas_stiefel_native_B": {
+        "R@1": 0.212,
+        "R@5": 0.417,
+        "cos": 0.3819
+      },
+      "ridge_ols": {
+        "R@1": 0.489,
+        "R@5": 0.741
+      }
+    },
+    "300": {
+      "raw_procrustes": {
+        "R@1": 0.002,
+        "R@5": 0.02,
+        "cos": 0.0856
+      },
+      "prh_whitened_pairs_only": {
+        "R@1": 0.344,
+        "R@5": 0.562,
+        "cos": 0.2555
+      },
+      "oas_stiefel_unpaired_cov_whitened": {
+        "R@1": 0.226,
+        "R@5": 0.437,
+        "cos": 0.2127
+      },
+      "oas_stiefel_native_B": {
+        "R@1": 0.692,
+        "R@5": 0.872,
+        "cos": 0.5462
+      },
+      "ridge_ols": {
+        "R@1": 0.807,
+        "R@5": 0.955
+      }
+    },
+    "1000": {
+      "raw_procrustes": {
+        "R@1": 0.007,
+        "R@5": 0.03,
+        "cos": 0.0948
+      },
+      "prh_whitened_pairs_only": {
+        "R@1": 0.582,
+        "R@5": 0.782,
+        "cos": 0.3144
+      },
+      "oas_stiefel_unpaired_cov_whitened": {
+        "R@1": 0.454,
+        "R@5": 0.688,
+        "cos": 0.2683
+      },
+      "oas_stiefel_native_B": {
+        "R@1": 0.89,
+        "R@5": 0.971,
+        "cos": 0.6263
+      },
+      "ridge_ols": {
+        "R@1": 0.896,
+        "R@5": 0.981
+      }
+    },
+    "3000": {
+      "raw_procrustes": {
+        "R@1": 0.009,
+        "R@5": 0.05,
+        "cos": 0.1036
+      },
+      "prh_whitened_pairs_only": {
+        "R@1": 0.671,
+        "R@5": 0.849,
+        "cos": 0.3336
+      },
+      "oas_stiefel_unpaired_cov_whitened": {
+        "R@1": 0.532,
+        "R@5": 0.745,
+        "cos": 0.291
+      },
+      "oas_stiefel_native_B": {
+        "R@1": 0.956,
+        "R@5": 0.989,
+        "cos": 0.6558
+      },
+      "ridge_ols": {
+        "R@1": 0.923,
+        "R@5": 0.988
+      }
+    }
+  },
+  "bench_2b": {
+    "val_cos": 0.4393,
+    "sigma_iso": 2.0447,
+    "modes": {
+      "no_noise": {
+        "zero_shot_img_mse": 0.2544,
+        "zero_shot_img_cos": 0.8735,
+        "zero_shot_img_R@1": 0.9993,
+        "zero_shot_img_R@5": 1.0,
+        "in_modal_txt_mse": 0.5805
+      },
+      "isotropic_matched": {
+        "zero_shot_img_mse": 0.5391,
+        "zero_shot_img_cos": 0.8556,
+        "zero_shot_img_R@1": 0.9973,
+        "zero_shot_img_R@5": 1.0,
+        "in_modal_txt_mse": 0.7042
+      },
+      "anisotropic_thm8c": {
+        "zero_shot_img_mse": 0.3901,
+        "zero_shot_img_cos": 0.8154,
+        "zero_shot_img_R@1": 0.991,
+        "zero_shot_img_R@5": 0.9997,
+        "in_modal_txt_mse": 0.6247
+      }
+    }
+  }
+}

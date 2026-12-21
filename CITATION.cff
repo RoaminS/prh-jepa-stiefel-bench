@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this toolkit or empirical benchmark suite, please cite the preprint and Lean 4 formalization below."
+type: software
+title: "PRH-JEPA-Stiefel-Bench: Theory-Derived PyTorch Toolkit and Reproducible Empirical Companion to PRH-JEPA-Extended"
+version: "v1.0.0"
+date-released: "2026-12-21"
+license: "Apache-2.0"
+repository-code: "https://github.com/RoaminS/prh-jepa-stiefel-bench"
+authors:
+  - family-names: "Kocupyr"
+    given-names: "Romain"
+    orcid: "https://orcid.org/0009-0004-3798-8232"
+references:
+  - type: article
+    title: "Certified Extensions of the Good-View Platonic Representation Hypothesis: Unequal-Dimension Stiefel Alignment, Anisotropic Modal Noise, and Real-Time Frozen Foundation Model Stitching"
+    authors:
+      - family-names: "Kocupyr"
+        given-names: "Romain"
+        orcid: "https://orcid.org/0009-0004-3798-8232"
+    year: 2026
+    doi: "10.5281/zenodo.25486988"
+  - type: software
+    title: "PRH-JEPA-Extended in Lean 4"
+    authors:
+      - family-names: "Kocupyr"
+        given-names: "Romain"
+        orcid: "https://orcid.org/0009-0004-3798-8232"
+    year: 2026
+    doi: "10.5281/zenodo.25452949"
+    repository-code: "https://github.com/RoaminS/prh-jepa-extended-lean4"

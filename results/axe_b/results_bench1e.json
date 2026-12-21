@@ -1,0 +1,32 @@
+{
+  "32": {
+    "bar_cov_r1": 0.9648,
+    "bar_cov_rm": 15.89,
+    "sigreg_bs_r1": 0.9648,
+    "sigreg_bs_rm": 13.46
+  },
+  "64": {
+    "bar_cov_r1": 0.9844,
+    "bar_cov_rm": 15.89,
+    "sigreg_bs_r1": 0.9844,
+    "sigreg_bs_rm": 14.48
+  },
+  "128": {
+    "bar_cov_r1": 0.9883,
+    "bar_cov_rm": 15.91,
+    "sigreg_bs_r1": 0.9922,
+    "sigreg_bs_rm": 15.43
+  },
+  "256": {
+    "bar_cov_r1": 0.9844,
+    "bar_cov_rm": 15.94,
+    "sigreg_bs_r1": 0.9883,
+    "sigreg_bs_rm": 15.9
+  },
+  "512": {
+    "bar_cov_r1": 0.9727,
+    "bar_cov_rm": 15.96,
+    "sigreg_bs_r1": 0.9961,
+    "sigreg_bs_rm": 15.96
+  }
+}

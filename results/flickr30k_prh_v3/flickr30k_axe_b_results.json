@@ -1,0 +1,614 @@
+[
+  {
+    "arm": "arm3_sigreg_views22_s1",
+    "kind": "sigreg",
+    "lamb": 0.02,
+    "views": [
+      2,
+      2
+    ],
+    "clip": 0.0,
+    "seed": 1,
+    "epochs_requested": 100,
+    "epochs_completed": 99,
+    "stop_reason": "completed_all_epochs",
+    "elapsed_min": 168.01,
+    "description": "Upstream collapse case (ablations.csv L24: R@1 = 0.000, V*B halved)",
+    "rankme": 174.65,
+    "collapsed": false,
+    "wit_1024_mknn": null,
+    "align_1k_val_pairs": {
+      "mknn": 0.2343,
+      "R@1": 0.26,
+      "R@5": 0.537,
+      "wR@1": 0.117,
+      "wR@5": 0.308,
+      "cos": 0.3547
+    },
+    "align_30k_pairs": {
+      "mknn": 0.2344,
+      "R@1": 0.323,
+      "R@5": 0.651,
+      "wR@1": 0.32,
+      "wR@5": 0.624,
+      "cos": 0.4096
+    },
+    "oas_stiefel_real_eval": {
+      "by_budget": {
+        "100": {
+          "raw_procrustes": {
+            "R@1": 0.076,
+            "R@5": 0.25,
+            "cos": 0.228
+          },
+          "prh_whitened_pairs_only": {
+            "R@1": 0.003,
+            "R@5": 0.023
+          },
+          "oas_stiefel_whitened": {
+            "R@1": 0.012,
+            "R@5": 0.045
+          },
+          "oas_stiefel_native_B": {
+            "R@1": 0.011,
+            "R@5": 0.049,
+            "cos": 0.0899
+          }
+        },
+        "300": {
+          "raw_procrustes": {
+            "R@1": 0.172,
+            "R@5": 0.433,
+            "cos": 0.2959
+          },
+          "prh_whitened_pairs_only": {
+            "R@1": 0.038,
+            "R@5": 0.123
+          },
+          "oas_stiefel_whitened": {
+            "R@1": 0.042,
+            "R@5": 0.112
+          },
+          "oas_stiefel_native_B": {
+            "R@1": 0.04,
+            "R@5": 0.143,
+            "cos": 0.224
+          }
+        },
+        "1014": {
+          "raw_procrustes": {
+            "R@1": 0.271,
+            "R@5": 0.548,
+            "cos": 0.3569
+          },
+          "prh_whitened_pairs_only": {
+            "R@1": 0.126,
+            "R@5": 0.322
+          },
+          "oas_stiefel_whitened": {
+            "R@1": 0.092,
+            "R@5": 0.249
+          },
+          "oas_stiefel_native_B": {
+            "R@1": 0.139,
+            "R@5": 0.376,
+            "cos": 0.3879
+          }
+        },
+        "5000": {
+          "raw_procrustes": {
+            "R@1": 0.302,
+            "R@5": 0.619,
+            "cos": 0.3985
+          },
+          "prh_whitened_pairs_only": {
+            "R@1": 0.24,
+            "R@5": 0.538
+          },
+          "oas_stiefel_whitened": {
+            "R@1": 0.19,
+            "R@5": 0.442
+          },
+          "oas_stiefel_native_B": {
+            "R@1": 0.286,
+            "R@5": 0.582,
+            "cos": 0.5378
+          }
+        },
+        "30014": {
+          "raw_procrustes": {
+            "R@1": 0.323,
+            "R@5": 0.651,
+            "cos": 0.4095
+          },
+          "prh_whitened_pairs_only": {
+            "R@1": 0.32,
+            "R@5": 0.624
+          },
+          "oas_stiefel_whitened": {
+            "R@1": 0.279,
+            "R@5": 0.552
+          },
+          "oas_stiefel_native_B": {
+            "R@1": 0.346,
+            "R@5": 0.672,
+            "cos": 0.5997
+          }
+        }
+      },
+      "anisotropy_thm8c": {
+        "dim_img": 768,
+        "dim_txt": 384,
+        "oas_rho_img": 0.00963,
+        "oas_rho_txt": 0.00159,
+        "sigma_top1": 0.9446,
+        "sigma_top10_mean": 0.8858,
+        "sigma_top32_mean": 0.7967,
+        "sigma_median": 0.2174,
+        "sigma_bottom32_mean": 0.0789,
+        "noise_std_top1_mode": 0.3282,
+        "noise_std_bottom32_mean": 0.9968,
+        "anisotropy_ratio_top10_vs_bottom32": 11.23
+      }
+    }
+  },
+  {
+    "arm": "arm6_barcov_views22_s1",
+    "kind": "barcov",
+    "lamb": 0.5,
+    "views": [
+      2,
+      2
+    ],
+    "clip": 0.0,
+    "seed": 1,
+    "epochs_requested": 100,
+    "epochs_completed": 99,
+    "stop_reason": "completed_all_epochs",
+    "elapsed_min": 166.37,
+    "description": "Axe B BarCovLoss on 2+2 views WITHOUT clipping (stress test vs arm3 collapse)",
+    "rankme": 204.96,
+    "collapsed": false,
+    "wit_1024_mknn": null,
+    "align_1k_val_pairs": {
+      "mknn": 0.2064,
+      "R@1": 0.229,
+      "R@5": 0.518,
+      "wR@1": 0.102,
+      "wR@5": 0.26,
+      "cos": 0.2924
+    },
+    "align_30k_pairs": {
+      "mknn": 0.2066,
+      "R@1": 0.327,
+      "R@5": 0.64,
+      "wR@1": 0.326,
+      "wR@5": 0.627,
+      "cos": 0.3614
+    },
+    "oas_stiefel_real_eval": {
+      "by_budget": {
+        "100": {
+          "raw_procrustes": {
+            "R@1": 0.049,
+            "R@5": 0.182,
+            "cos": 0.1697
+          },
+          "prh_whitened_pairs_only": {
+            "R@1": 0.001,
+            "R@5": 0.007
+          },
+          "oas_stiefel_whitened": {
+            "R@1": 0.013,
+            "R@5": 0.041
+          },
+          "oas_stiefel_native_B": {
+            "R@1": 0.013,
+            "R@5": 0.035,
+            "cos": 0.0736
+          }
+        },
+        "300": {
+          "raw_procrustes": {
+            "R@1": 0.135,
+            "R@5": 0.364,
+            "cos": 0.2311
+          },
+          "prh_whitened_pairs_only": {
+            "R@1": 0.036,
+            "R@5": 0.108
+          },
+          "oas_stiefel_whitened": {
+            "R@1": 0.026,
+            "R@5": 0.098
+          },
+          "oas_stiefel_native_B": {
+            "R@1": 0.032,
+            "R@5": 0.111,
+            "cos": 0.1585
+          }
+        },
+        "1014": {
+          "raw_procrustes": {
+            "R@1": 0.218,
+            "R@5": 0.502,
+            "cos": 0.295
+          },
+          "prh_whitened_pairs_only": {
+            "R@1": 0.106,
+            "R@5": 0.264
+          },
+          "oas_stiefel_whitened": {
+            "R@1": 0.082,
+            "R@5": 0.214
+          },
+          "oas_stiefel_native_B": {
+            "R@1": 0.102,
+            "R@5": 0.285,
+            "cos": 0.2884
+          }
+        },
+        "5000": {
+          "raw_procrustes": {
+            "R@1": 0.297,
+            "R@5": 0.599,
+            "cos": 0.3435
+          },
+          "prh_whitened_pairs_only": {
+            "R@1": 0.237,
+            "R@5": 0.507
+          },
+          "oas_stiefel_whitened": {
+            "R@1": 0.199,
+            "R@5": 0.44
+          },
+          "oas_stiefel_native_B": {
+            "R@1": 0.265,
+            "R@5": 0.549,
+            "cos": 0.4177
+          }
+        },
+        "30014": {
+          "raw_procrustes": {
+            "R@1": 0.327,
+            "R@5": 0.64,
+            "cos": 0.3613
+          },
+          "prh_whitened_pairs_only": {
+            "R@1": 0.326,
+            "R@5": 0.627
+          },
+          "oas_stiefel_whitened": {
+            "R@1": 0.292,
+            "R@5": 0.569
+          },
+          "oas_stiefel_native_B": {
+            "R@1": 0.353,
+            "R@5": 0.656,
+            "cos": 0.4797
+          }
+        }
+      },
+      "anisotropy_thm8c": {
+        "dim_img": 768,
+        "dim_txt": 384,
+        "oas_rho_img": 0.00963,
+        "oas_rho_txt": 0.00211,
+        "sigma_top1": 0.9177,
+        "sigma_top10_mean": 0.8583,
+        "sigma_top32_mean": 0.7635,
+        "sigma_median": 0.2098,
+        "sigma_bottom32_mean": 0.0758,
+        "noise_std_top1_mode": 0.3973,
+        "noise_std_bottom32_mean": 0.997,
+        "anisotropy_ratio_top10_vs_bottom32": 11.32
+      }
+    }
+  },
+  {
+    "arm": "arm1_sigreg_default",
+    "kind": "sigreg",
+    "lamb": 0.02,
+    "views": [
+      2,
+      6
+    ],
+    "clip": 0.0,
+    "seed": 0,
+    "epochs_requested": 70,
+    "epochs_completed": 69,
+    "stop_reason": "completed_all_epochs",
+    "elapsed_min": 308.4,
+    "description": "Upstream default (paper Table 1 / ablations.csv: R@1 ~ 0.248)",
+    "rankme": 196.33,
+    "collapsed": false,
+    "wit_1024_mknn": null,
+    "align_1k_val_pairs": {
+      "mknn": 0.2295,
+      "R@1": 0.244,
+      "R@5": 0.526,
+      "wR@1": 0.102,
+      "wR@5": 0.293,
+      "cos": 0.3433
+    },
+    "align_30k_pairs": {
+      "mknn": 0.2291,
+      "R@1": 0.325,
+      "R@5": 0.642,
+      "wR@1": 0.309,
+      "wR@5": 0.635,
+      "cos": 0.4056
+    },
+    "oas_stiefel_real_eval": {
+      "by_budget": {
+        "100": {
+          "raw_procrustes": {
+            "R@1": 0.076,
+            "R@5": 0.246,
+            "cos": 0.2137
+          },
+          "prh_whitened_pairs_only": {
+            "R@1": 0.005,
+            "R@5": 0.016
+          },
+          "oas_stiefel_whitened": {
+            "R@1": 0.016,
+            "R@5": 0.043
+          },
+          "oas_stiefel_native_B": {
+            "R@1": 0.016,
+            "R@5": 0.049,
+            "cos": 0.0754
+          }
+        },
+        "300": {
+          "raw_procrustes": {
+            "R@1": 0.162,
+            "R@5": 0.418,
+            "cos": 0.2838
+          },
+          "prh_whitened_pairs_only": {
+            "R@1": 0.037,
+            "R@5": 0.132
+          },
+          "oas_stiefel_whitened": {
+            "R@1": 0.04,
+            "R@5": 0.105
+          },
+          "oas_stiefel_native_B": {
+            "R@1": 0.055,
+            "R@5": 0.158,
+            "cos": 0.2035
+          }
+        },
+        "1014": {
+          "raw_procrustes": {
+            "R@1": 0.255,
+            "R@5": 0.541,
+            "cos": 0.3479
+          },
+          "prh_whitened_pairs_only": {
+            "R@1": 0.126,
+            "R@5": 0.31
+          },
+          "oas_stiefel_whitened": {
+            "R@1": 0.085,
+            "R@5": 0.243
+          },
+          "oas_stiefel_native_B": {
+            "R@1": 0.148,
+            "R@5": 0.364,
+            "cos": 0.3529
+          }
+        },
+        "5000": {
+          "raw_procrustes": {
+            "R@1": 0.301,
+            "R@5": 0.603,
+            "cos": 0.3921
+          },
+          "prh_whitened_pairs_only": {
+            "R@1": 0.234,
+            "R@5": 0.53
+          },
+          "oas_stiefel_whitened": {
+            "R@1": 0.188,
+            "R@5": 0.428
+          },
+          "oas_stiefel_native_B": {
+            "R@1": 0.284,
+            "R@5": 0.585,
+            "cos": 0.4938
+          }
+        },
+        "30014": {
+          "raw_procrustes": {
+            "R@1": 0.325,
+            "R@5": 0.642,
+            "cos": 0.4055
+          },
+          "prh_whitened_pairs_only": {
+            "R@1": 0.309,
+            "R@5": 0.635
+          },
+          "oas_stiefel_whitened": {
+            "R@1": 0.274,
+            "R@5": 0.553
+          },
+          "oas_stiefel_native_B": {
+            "R@1": 0.38,
+            "R@5": 0.671,
+            "cos": 0.5567
+          }
+        }
+      },
+      "anisotropy_thm8c": {
+        "dim_img": 768,
+        "dim_txt": 384,
+        "oas_rho_img": 0.00963,
+        "oas_rho_txt": 0.00209,
+        "sigma_top1": 0.9432,
+        "sigma_top10_mean": 0.8802,
+        "sigma_top32_mean": 0.7902,
+        "sigma_median": 0.2113,
+        "sigma_bottom32_mean": 0.0771,
+        "noise_std_top1_mode": 0.3324,
+        "noise_std_bottom32_mean": 0.9969,
+        "anisotropy_ratio_top10_vs_bottom32": 11.42
+      }
+    }
+  },
+  {
+    "arm": "arm4_barcov_default",
+    "kind": "barcov",
+    "lamb": 0.5,
+    "views": [
+      2,
+      6
+    ],
+    "clip": 0.0,
+    "seed": 0,
+    "epochs_requested": 70,
+    "epochs_completed": 69,
+    "stop_reason": "completed_all_epochs",
+    "elapsed_min": 306.11,
+    "description": "Axe B BarCovLoss drop-in on exact default recipe",
+    "rankme": 196.21,
+    "collapsed": false,
+    "wit_1024_mknn": null,
+    "align_1k_val_pairs": {
+      "mknn": 0.2331,
+      "R@1": 0.222,
+      "R@5": 0.518,
+      "wR@1": 0.117,
+      "wR@5": 0.316,
+      "cos": 0.3344
+    },
+    "align_30k_pairs": {
+      "mknn": 0.2334,
+      "R@1": 0.306,
+      "R@5": 0.632,
+      "wR@1": 0.33,
+      "wR@5": 0.655,
+      "cos": 0.3989
+    },
+    "oas_stiefel_real_eval": {
+      "by_budget": {
+        "100": {
+          "raw_procrustes": {
+            "R@1": 0.056,
+            "R@5": 0.197,
+            "cos": 0.2008
+          },
+          "prh_whitened_pairs_only": {
+            "R@1": 0.004,
+            "R@5": 0.013
+          },
+          "oas_stiefel_whitened": {
+            "R@1": 0.018,
+            "R@5": 0.055
+          },
+          "oas_stiefel_native_B": {
+            "R@1": 0.01,
+            "R@5": 0.042,
+            "cos": 0.0729
+          }
+        },
+        "300": {
+          "raw_procrustes": {
+            "R@1": 0.146,
+            "R@5": 0.375,
+            "cos": 0.2694
+          },
+          "prh_whitened_pairs_only": {
+            "R@1": 0.047,
+            "R@5": 0.149
+          },
+          "oas_stiefel_whitened": {
+            "R@1": 0.045,
+            "R@5": 0.128
+          },
+          "oas_stiefel_native_B": {
+            "R@1": 0.044,
+            "R@5": 0.13,
+            "cos": 0.191
+          }
+        },
+        "1014": {
+          "raw_procrustes": {
+            "R@1": 0.235,
+            "R@5": 0.526,
+            "cos": 0.3364
+          },
+          "prh_whitened_pairs_only": {
+            "R@1": 0.126,
+            "R@5": 0.348
+          },
+          "oas_stiefel_whitened": {
+            "R@1": 0.107,
+            "R@5": 0.278
+          },
+          "oas_stiefel_native_B": {
+            "R@1": 0.145,
+            "R@5": 0.352,
+            "cos": 0.3471
+          }
+        },
+        "5000": {
+          "raw_procrustes": {
+            "R@1": 0.287,
+            "R@5": 0.592,
+            "cos": 0.3841
+          },
+          "prh_whitened_pairs_only": {
+            "R@1": 0.263,
+            "R@5": 0.571
+          },
+          "oas_stiefel_whitened": {
+            "R@1": 0.21,
+            "R@5": 0.506
+          },
+          "oas_stiefel_native_B": {
+            "R@1": 0.254,
+            "R@5": 0.565,
+            "cos": 0.4805
+          }
+        },
+        "30014": {
+          "raw_procrustes": {
+            "R@1": 0.306,
+            "R@5": 0.632,
+            "cos": 0.3988
+          },
+          "prh_whitened_pairs_only": {
+            "R@1": 0.33,
+            "R@5": 0.655
+          },
+          "oas_stiefel_whitened": {
+            "R@1": 0.311,
+            "R@5": 0.604
+          },
+          "oas_stiefel_native_B": {
+            "R@1": 0.338,
+            "R@5": 0.654,
+            "cos": 0.5434
+          }
+        }
+      },
+      "anisotropy_thm8c": {
+        "dim_img": 768,
+        "dim_txt": 384,
+        "oas_rho_img": 0.00963,
+        "oas_rho_txt": 0.00182,
+        "sigma_top1": 0.9395,
+        "sigma_top10_mean": 0.8826,
+        "sigma_top32_mean": 0.7976,
+        "sigma_median": 0.2397,
+        "sigma_bottom32_mean": 0.0813,
+        "noise_std_top1_mode": 0.3426,
+        "noise_std_bottom32_mean": 0.9965,
+        "anisotropy_ratio_top10_vs_bottom32": 10.86
+      }
+    }
+  }
+]

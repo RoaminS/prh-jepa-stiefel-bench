@@ -1,0 +1,21 @@
+{
+  "val_cos": 0.4788,
+  "sigma_iso": 1.8334,
+  "modes": {
+    "no_noise": {
+      "zero_shot_CE": 4.1532,
+      "token_acc": 0.4486,
+      "exact_4tok_acc": 0.0257
+    },
+    "isotropic_matched": {
+      "zero_shot_CE": 2.194,
+      "token_acc": 0.39,
+      "exact_4tok_acc": 0.0123
+    },
+    "anisotropic_thm8c": {
+      "zero_shot_CE": 2.1238,
+      "token_acc": 0.4409,
+      "exact_4tok_acc": 0.015
+    }
+  }
+}

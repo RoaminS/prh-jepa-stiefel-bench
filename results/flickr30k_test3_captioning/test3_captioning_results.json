@@ -1,0 +1,230 @@
+{
+  "total_elapsed_min": 48.43,
+  "single_caption_anisotropy": 29.18,
+  "c_mean": 0.1858,
+  "c_rms": 0.2612,
+  "results": [
+    {
+      "mode": "no_noise",
+      "train_loss_final": 0.8811,
+      "zero_shot_ce_5000": 4.3527,
+      "zero_shot_ppl_5000": 77.69,
+      "gen200_granite_cos_max": 0.8787,
+      "gen200_granite_cos_mean": 0.8474,
+      "gen200_unigram_f1": 0.4127,
+      "elapsed_min": 18.86
+    },
+    {
+      "mode": "lecun_iso_mean",
+      "train_loss_final": 2.3885,
+      "zero_shot_ce_5000": 2.384,
+      "zero_shot_ppl_5000": 10.85,
+      "gen200_granite_cos_max": 0.8199,
+      "gen200_granite_cos_mean": 0.7823,
+      "gen200_unigram_f1": 0.4236,
+      "elapsed_min": 19.48
+    },
+    {
+      "mode": "lecun_iso_rms",
+      "train_loss_final": 2.3387,
+      "zero_shot_ce_5000": 2.3487,
+      "zero_shot_ppl_5000": 10.47,
+      "gen200_granite_cos_max": 0.853,
+      "gen200_granite_cos_mean": 0.8147,
+      "gen200_unigram_f1": 0.4332,
+      "elapsed_min": 18.7
+    },
+    {
+      "mode": "thm8c_anisotropic",
+      "train_loss_final": 2.0744,
+      "zero_shot_ce_5000": 2.3492,
+      "zero_shot_ppl_5000": 10.48,
+      "gen200_granite_cos_max": 0.8875,
+      "gen200_granite_cos_mean": 0.8462,
+      "gen200_unigram_f1": 0.4663,
+      "elapsed_min": 19.84
+    }
+  ],
+  "side_by_side_20": [
+    {
+      "img_idx": 0,
+      "filename": "1007129816.jpg",
+      "human_ref": "The man with pierced ears is wearing glasses and an orange hat.",
+      "no_noise": "A man with a hat on and a hat with a reddish-orange mustache is smiling at the top of",
+      "lecun_iso_mean": "A man in a hat and a hat is standing in front of a large crowd.",
+      "lecun_iso_rms": "A man in a hat and hat is looking at a computer screen.",
+      "thm8c_anisotropic": "A man with a hat and hat is wearing a hat."
+    },
+    {
+      "img_idx": 1,
+      "filename": "1009434119.jpg",
+      "human_ref": "A black and white dog is running in a grassy garden surrounded by a white fence.",
+      "no_noise": "Three dogs in the grass attempting to catch a lassus.",
+      "lecun_iso_mean": "A man in a black shirt and jeans is walking down the street.",
+      "lecun_iso_rms": "A dog running through the grass.",
+      "thm8c_anisotropic": "Two dogs are running through the grass."
+    },
+    {
+      "img_idx": 2,
+      "filename": "101362133.jpg",
+      "human_ref": "A young female student performing a downward kick to break a board held by her Karate instructor.",
+      "no_noise": "A man practicing a martial arts move, kicking at the other people in the air.",
+      "lecun_iso_mean": "A man in a red shirt is playing a guitar.",
+      "lecun_iso_rms": "A martial arts class is practicing in front of a crowd.",
+      "thm8c_anisotropic": "Two martial arts students sparring in a gym."
+    },
+    {
+      "img_idx": 3,
+      "filename": "102617084.jpg",
+      "human_ref": "Five snowmobile riders all wearing helmets and goggles line up in a snowy clearing in a forest in front of their snowmobiles; they are all wearing black snow pants and from left to right they are wearing a black coat, white coat, red coat, blue coat, and black coat.",
+      "no_noise": "Two firefighters in jackets and helmets are standing on a snowclad mountain.",
+      "lecun_iso_mean": "A man in a red shirt and a woman in a white shirt are standing in front of a large building.",
+      "lecun_iso_rms": "A snowboarder is jumping over a snow covered hill.",
+      "thm8c_anisotropic": "Two people wearing winter gear are standing on a snow covered mountain."
+    },
+    {
+      "img_idx": 4,
+      "filename": "10287332.jpg",
+      "human_ref": "Two men sitting on the roof of a house while another one stands on a ladder.",
+      "no_noise": "Man on a roof doing a roof lift.",
+      "lecun_iso_mean": "A man in a red shirt is standing on a ladder.",
+      "lecun_iso_rms": "A man is climbing a ladder to a building.",
+      "thm8c_anisotropic": "A man is climbing a roof."
+    },
+    {
+      "img_idx": 5,
+      "filename": "1039637574.jpg",
+      "human_ref": "A bride in a light pink dress poses for a picture with male relatives and is being photographed by a man in a cream shirt with white pants.",
+      "no_noise": "A line of onlookers stand in a wedding gown and stand on a white rope.",
+      "lecun_iso_mean": "A man in a white shirt and black pants is standing in front of a white wall.",
+      "lecun_iso_rms": "A bride and groom are standing in front of a wedding cake.",
+      "thm8c_anisotropic": "A bride and groom are dressed in formal attire."
+    },
+    {
+      "img_idx": 6,
+      "filename": "1043819504.jpg",
+      "human_ref": "A group of 11 people in winter wear such as beanies, skiing jackets, gloves and backpacks are standing in snow paddles outside a house made of ice blocks while a person in front of the door seems to be leading them.",
+      "no_noise": "A group of people in winter coats and red hats standing outside of a door that has a large red door.",
+      "lecun_iso_mean": "A man in a red shirt is standing in front of a building.",
+      "lecun_iso_rms": "A snowboarder in a red jacket is jumping over a snow covered hill.",
+      "thm8c_anisotropic": "A group of people in winter coats are standing outside in the snow."
+    },
+    {
+      "img_idx": 7,
+      "filename": "1043910339.jpg",
+      "human_ref": "A baseball player in red leaps into the air to avoid a player in blue, who is shortly behind him as he catches the ball, while other blue team members look on in the background.",
+      "no_noise": "Baseball player in a baseball game jumps to catch a ball while another player in a blue uniform is in the",
+      "lecun_iso_mean": "A baseball player in a white uniform is sliding into home plate.",
+      "lecun_iso_rms": "Baseball player in blue uniform throwing a baseball.",
+      "thm8c_anisotropic": "A baseball player is sliding into home plate while the catcher is trying to tag him."
+    },
+    {
+      "img_idx": 8,
+      "filename": "1044798682.jpg",
+      "human_ref": "A man wearing a hat and a white shirt is cleaning windows.",
+      "no_noise": "A man in a blue jacket laying on the scaffolding of a building with two men on the roof.",
+      "lecun_iso_mean": "A man in a blue shirt is working on a roof.",
+      "lecun_iso_rms": "Construction workers are working on a building.",
+      "thm8c_anisotropic": "Construction workers are working on a building."
+    },
+    {
+      "img_idx": 9,
+      "filename": "1071201387.jpg",
+      "human_ref": "A man wearing a reflective vest sits on the sidewalk and holds up pamphlets with bicycles on the cover.",
+      "no_noise": "A man with a yellow life jacket and a man with a cellphone sit on the sidewalk outside a jail.",
+      "lecun_iso_mean": "A man in a black shirt and a woman in a white shirt are sitting on a bench.",
+      "lecun_iso_rms": "A man in a yellow shirt and a woman in a white shirt are sitting on a bench.",
+      "thm8c_anisotropic": "A man in a white shirt is sitting on a bench reading a newspaper."
+    },
+    {
+      "img_idx": 10,
+      "filename": "107969134.jpg",
+      "human_ref": "A mother decides to take her child on a piggyback ride outside their apartment complex.",
+      "no_noise": "A woman holding a smiling child's back to a man's shoulders in front of a rural landscape.",
+      "lecun_iso_mean": "A woman in a blue shirt and a man in a white shirt are standing in front of a building.",
+      "lecun_iso_rms": "A woman is holding a baby in a blue shirt.",
+      "thm8c_anisotropic": "A woman holds a child."
+    },
+    {
+      "img_idx": 11,
+      "filename": "1080230428.jpg",
+      "human_ref": "A male volleyball player in red trunks tries to block the shot of the opposing player during a professional volleyball game.",
+      "no_noise": "A beach volleyball game with volleyball players getting ready for the crowd",
+      "lecun_iso_mean": "A man in a white shirt and jeans is sitting on a bench.",
+      "lecun_iso_rms": "A man in a red shirt is playing volleyball.",
+      "thm8c_anisotropic": "A volleyball player is about to hit the volleyball."
+    },
+    {
+      "img_idx": 12,
+      "filename": "1082250005.jpg",
+      "human_ref": "A woman wearing a pink shirt and red apron stands in her restaurant holding food and surrounded by bagged breads, a microwave and the chalkboard menu up on the wall.",
+      "no_noise": "A man is holding a plate of food that is being served at a fast food establishment.",
+      "lecun_iso_mean": "A man in a black shirt is cooking food.",
+      "lecun_iso_rms": "A chef preparing food in a restaurant.",
+      "thm8c_anisotropic": "A chef is preparing food in a restaurant."
+    },
+    {
+      "img_idx": 13,
+      "filename": "1089059626.jpg",
+      "human_ref": "An Asian man in spectacles and a t-shirt preparing some food.",
+      "no_noise": "A man in a silver sash is pouring a sash into a third-quarter grill.",
+      "lecun_iso_mean": "A man in a red shirt is sitting on a bench.",
+      "lecun_iso_rms": "A man in a suit is talking to a woman in a red dress.",
+      "thm8c_anisotropic": "A man in a red shirt is holding a cup of coffee."
+    },
+    {
+      "img_idx": 14,
+      "filename": "109260218.jpg",
+      "human_ref": "Spelunkers pose inside a rock cavern while bathed in sunlight from the surface.",
+      "no_noise": "A group of people are waiting in a cave in the dark.",
+      "lecun_iso_mean": "A man in a blue shirt is standing in front of a large building.",
+      "lecun_iso_rms": "A man in a blue jacket is standing in a crowd.",
+      "thm8c_anisotropic": "A group of people climbing a rock face."
+    },
+    {
+      "img_idx": 15,
+      "filename": "109656696.jpg",
+      "human_ref": "A girl in a polka dotted blue jean dress walks barefoot on a balance beam.",
+      "no_noise": "A little girl is playing gymnastics.",
+      "lecun_iso_mean": "A young boy in a blue shirt is playing with a toy train set.",
+      "lecun_iso_rms": "A little girl is playing in a playground.",
+      "thm8c_anisotropic": "A little girl is jumping on a trampoline."
+    },
+    {
+      "img_idx": 16,
+      "filename": "1104087374.jpg",
+      "human_ref": "A couple is sitting on the sand with their feet in the water, and they are shaking hands.",
+      "no_noise": "Two men share a moment on the sand.",
+      "lecun_iso_mean": "A man in a white shirt and jeans is sitting on a bench.",
+      "lecun_iso_rms": "A man in a red shirt and jeans is sitting on a bench.",
+      "thm8c_anisotropic": "Two men and a woman are sitting on the beach."
+    },
+    {
+      "img_idx": 17,
+      "filename": "110671448.jpg",
+      "human_ref": "A woman standing with 3 other people in a store with two tables, some shelves with coffee and tea for sale, and a refrigerated drink case.",
+      "no_noise": "A group of women in hats and clothing are at a store.",
+      "lecun_iso_mean": "A man in a blue shirt is standing in front of a store.",
+      "lecun_iso_rms": "A man in a blue shirt is looking at a woman in a white shirt.",
+      "thm8c_anisotropic": "A group of people are looking at merchandise at a store."
+    },
+    {
+      "img_idx": 18,
+      "filename": "111497985.jpg",
+      "human_ref": "The person has a striped shirt on and is holding on to a rope on a mountain.",
+      "no_noise": "A woman with a mountain climbing outfit on climbing a hill with a rolling hill in the background",
+      "lecun_iso_mean": "A man in a blue shirt is standing on a ladder.",
+      "lecun_iso_rms": "A man in a green shirt is climbing a rock wall.",
+      "thm8c_anisotropic": "A climber is climbing a rock wall."
+    },
+    {
+      "img_idx": 19,
+      "filename": "1131056918.jpg",
+      "human_ref": "Two young attractive women in front of a store drop coins for street performers.",
+      "no_noise": "A man is standing at the street corner and selling his shoes for sale",
+      "lecun_iso_mean": "A man in a blue shirt is standing in front of a store window.",
+      "lecun_iso_rms": "A man in a suit is standing in front of a store window.",
+      "thm8c_anisotropic": "A man in a suit is standing in front of a store."
+    }
+  ]
+}
