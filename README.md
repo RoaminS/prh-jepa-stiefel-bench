@@ -68,7 +68,7 @@ resmlp = StiefelResidualAdapter(adapter, hidden_dim=1536, dropout=0.20)
 | **T8(c–d)** (`I - ΣΣᵀ ⪰ 0`) | `anisotropic_modal_noise_matrices` | `benchmarks/kaggle_test3_captioning_thm8c.py` → `results/flickr30k_test3_captioning/test3_captioning_results.json` | `10.9×–67.7×` cross-modal anisotropy across 9 real models; **+6.8 pts** Granite cosine & **+4.3 pts** Unigram-F1 vs `iso_mean` (`+3.45` / `+3.31` vs `iso_rms`) |
 | **T11** (`soft_anticollapse_phase_transition`) | `BarCovLoss` | `benchmarks/bench1cd_thm11_and_batch_drift.py`, `benchmarks/kaggle_flickr30k_prh_v3.py` → `results/flickr30k_prh_v3/flickr30k_axe_b_results.json` | `4/4` full rank in finite-world stress; `+30.3` to `+50.8` `RankMe` on real Flickr30k |
 | **T12** (`finite_sample_mixture_prh_concentration`) | `BoundedScalingLaw6P` | `benchmarks/bench4_scaling_law_and_views.py` → `results/upstream_prh_proof_data/phase_grid.csv` (145 real GPU runs) | **−45 %** 320M extrapolation RMSE (`0.0156` vs `0.0284`) with 1 fewer parameter and strictly bounded `M → ∞` |
-| Unpaired QAP filtering | `spectral_consensus_restarts` | `benchmarks/bench3_pairfree_consensus.py` → `results/axe_b/results_bench3.json` | **−64 %** mean FOSCTTM (`0.0593` vs `0.1656`) on controlled QAP restart benchmark |
+| Unpaired QAP filtering | `spectral_consensus_restarts` | `benchmarks/bench3_pairfree_consensus.py` → `results/axe_b/results_bench3.json` | **−64 %** mean FOSCTTM (`0.0251` vs `0.0696`) on controlled QAP restart benchmark |
 
 ---
 
